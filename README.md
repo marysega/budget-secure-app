@@ -1,5 +1,16 @@
 # Budget Secure App (MVP)
 
+
+⚠️ Status: Work in progress (MVP in progress)
+
+## Current progress
+- [x] Repo structure (frontend Expo + backend FastAPI)
+- [x] API health endpoint (/health)
+- [ ] Auth (JWT + password hashing)
+- [ ] Transactions CRUD
+- [ ] Forecast + alerts
+- [ ] Deployment
+
 ## Structure
 - `frontend/` Expo (React Native)
 - `backend/` FastAPI
